@@ -13,7 +13,7 @@ Eight patterns, eight coat colours, five kinds of eyes, short or long fur, ears 
 - **Save film** gives an 8 second loop as mp4, or webm where the browser has no mp4.
 - **Send link** opens the same cat for somebody else. The choices and the name are in the part of the address after `#`, which browsers do not send to the server.
 
-There is no account and nothing is uploaded. You may use the pictures and films for anything, also commercially.
+There is no account, and your pictures and choices are never uploaded. You may use the pictures and films for anything, also commercially.
 
 **Just need a picture?** [50 cats with transparent backgrounds](https://nishida-s-08.github.io/felt-cat/pictures/), free for anything.
 
@@ -29,3 +29,5 @@ node build.mjs          # writes site/
 ```
 
 [日本語の説明](README.ja.md) · MIT licence
+
+The hosted page counts visits with [GoatCounter](https://www.goatcounter.com/): page path, title, referring site and screen width, without cookies. Copies you host yourself are not counted.

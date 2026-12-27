@@ -11,7 +11,7 @@ export const gallery = ({ B, l, t, groups }) => { const ja = l === 'ja', up = ja
 <meta property="og:title" content="${esc(t.title)}"><meta property="og:description" content="${esc(t.desc)}"><meta property="og:image" content="${B}media/pictures.jpg"><meta property="og:url" content="${self}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="${up}media/icon.png"><link rel="stylesheet" href="${up}pictures.css">
 <script type="application/ld+json">${JSON.stringify(ld).replaceAll('<', '\\u003c')}</script>
-</head>
+<script>/* visit count (GoatCounter, no cookies): page path, title, referring site and screen width only */if(location.hostname==="nishida-s-08.github.io"&&!navigator.webdriver&&self===top)navigator.sendBeacon("https://nsamurai.goatcounter.com/count?"+new URLSearchParams({p:location.pathname,t:document.title,r:document.referrer.split(/[?#]/)[0],s:screen.width,rnd:Math.random().toString(36).slice(2)}))</script></head>
 <body>
 <header><a class="lang" href="${ja ? '../../pictures/' : '../ja/pictures/'}" lang="${ja ? 'en' : 'ja'}">${ja ? 'English' : '日本語'}</a>
 <h1>${t.h}</h1><p>${t.p}</p><p id="use">${t.use}</p><p><a class="go" href="../">${t.make}</a></p></header>
