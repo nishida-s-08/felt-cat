@@ -16,7 +16,7 @@ export const gallery = ({ B, l, t, groups }) => { const ja = l === 'ja', up = ja
 <header><a class="lang" href="${ja ? '../../pictures/' : '../ja/pictures/'}" lang="${ja ? 'en' : 'ja'}">${ja ? 'English' : '日本語'}</a>
 <h1>${t.h}</h1><p>${t.p}</p><p id="use">${t.use}</p><p><a class="go" href="../">${t.make}</a></p></header>
 <main>${groups.map((g) => `<section><h2>${g.name}</h2><ul>${g.items.map((i) => `<li><a href="${up}pictures/${i.id}.png" download><img src="${up}pictures/s/${i.id}.png" width="320" height="320" loading="lazy" alt="${esc(i.alt)}"><span>${i.label}</span></a><a class="own" href="../#${i.hash.replaceAll('&', '&amp;')}" aria-label="${esc(i.alt)} ${t.own}">${t.own}</a></li>`).join('')}</ul></section>`).join('\n')}</main>
-<footer><p><a href="${t.other[1]}">${t.other[0]}</a></p><p><a href="https://nishida-s-08.github.io/${ja ? 'ja/' : ''}">${t.more}</a></p></footer>
+<footer><p><a href="https://nishida-s-08.github.io/felt-new-year/${ja ? 'ja/' : ''}ready/">${ja ? '羊と並んだ未年の年賀状も、無料で保存できます（28組）' : 'Finished New Year cards with a felt sheep, also free'}</a></p><p><a href="${t.other[1]}">${t.other[0]}</a></p><p><a href="https://nishida-s-08.github.io/${ja ? 'ja/' : ''}">${t.more}</a></p></footer>
 </body>
 </html>
 ` }
