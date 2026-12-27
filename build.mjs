@@ -39,7 +39,7 @@ ${set('eyes', t.eyes, t.eye, 'dots')}
 ${set('collar', t.collar, t.collars, 'dots')}
 ${set('wall', t.wall, t.walls, 'dots')}
 </form>
-<footer><p>${t.foot} <a href="https://nishida-s-08.github.io/needle-felt/${ja ? 'ja/' : ''}">needle-felt</a></p><p><a href="https://nishida-s-08.github.io/${ja ? 'ja/' : ''}">${t.foot2}</a></p></footer>
+<footer><p>${ja ? '犬はこちら：' : 'Have a dog?'} <a href="https://nishida-s-08.github.io/felt-dog/${ja ? 'ja/' : ''}">${ja ? 'うちの犬を、羊毛フェルトに' : 'Your dog, in felt'}</a></p><p>${t.foot} <a href="https://nishida-s-08.github.io/needle-felt/${ja ? 'ja/' : ''}">needle-felt</a></p><p><a href="https://nishida-s-08.github.io/${ja ? 'ja/' : ''}">${t.foot2}</a></p></footer>
 </main>
 <div id="keep"><p id="say" role="status"></p><button id="pic" type="button">${t.pic}</button><button id="vid" type="button">${t.vid}</button><button id="link" type="button">${t.link}</button></div>
 <script type="application/json" id="tx">${JSON.stringify({ ...t.js, root: './' }).replaceAll('<', '\\u003c')}</script>
