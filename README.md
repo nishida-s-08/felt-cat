@@ -15,6 +15,8 @@ Eight patterns, eight coat colours, five kinds of eyes, short or long fur, ears 
 
 There is no account and nothing is uploaded. You may use the pictures and films for anything, also commercially.
 
+**Just need a picture?** [50 cats with transparent backgrounds](https://nishida-s-08.github.io/felt-cat/pictures/), free for anything.
+
 ## How it is made
 
 No model files and no images of fur. The cat is a list of eggs and sticks in [`src/cat.js`](src/cat.js), and the wool is grown on it in the page. The wool and the stop motion come from [needle-felt](https://github.com/nishida-s-08/needle-felt), a skill that lets coding agents make scenes like this one, and the soft light from [long-exposure](https://github.com/nishida-s-08/long-exposure).

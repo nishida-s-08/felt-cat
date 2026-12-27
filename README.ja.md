@@ -15,6 +15,8 @@
 
 登録はいりません。どこにも送信しません。できた画像と動画は、商用も含めて自由に使えます。
 
+**画像だけほしい人へ**：[背景が透明の猫の画像 50点](https://nishida-s-08.github.io/felt-cat/ja/pictures/)があります。商用も含めて自由に使えます。
+
 ## しくみ
 
 3Dモデルのファイルも、毛の画像も使っていません。猫は [`src/cat.js`](src/cat.js) に卵形と棒を並べた物で、羊毛はページの中で生やしています。羊毛とコマ撮りの部分は [needle-felt](https://github.com/nishida-s-08/needle-felt)（AIにこのような場面を作らせるスキル）、やわらかい光は [long-exposure](https://github.com/nishida-s-08/long-exposure) です。
