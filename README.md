@@ -9,6 +9,7 @@
 Eight patterns, eight coat colours, five kinds of eyes, short or long fur, ears up or folded, and a collar if yours would put up with one. The cat looks around, blinks and moves its tail, like a puppet in a stop-motion film.
 
 - **Save picture** gives a square PNG, 1600 pixels wide, good as a profile picture.
+- Choose the crossed-out wall and the picture comes without a background, down to the loose hairs. Handy for slides, stickers and blog posts.
 - **Save film** gives an 8 second loop as mp4, or webm where the browser has no mp4.
 - **Send link** opens the same cat for somebody else. The choices and the name are in the part of the address after `#`, which browsers do not send to the server.
 
