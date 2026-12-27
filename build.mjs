@@ -39,7 +39,7 @@ ${set('eyes', t.eyes, t.eye, 'dots')}
 ${set('collar', t.collar, t.collars, 'dots')}
 ${set('wall', t.wall, t.walls, 'dots')}
 </form>
-<footer><p><a href="pictures/">${ja ? '背景が透明の無料画像 50点' : '50 free cut-out pictures'}</a></p><p>${ja ? '犬はこちら：' : 'Have a dog?'} <a href="https://nishida-s-08.github.io/felt-dog/${ja ? 'ja/' : ''}">${ja ? 'うちの犬を、羊毛フェルトに' : 'Your dog, in felt'}</a></p><p>${t.foot} <a href="https://nishida-s-08.github.io/needle-felt/${ja ? 'ja/' : ''}">needle-felt</a></p><p><a href="https://nishida-s-08.github.io/${ja ? 'ja/' : ''}">${t.foot2}</a></p></footer>
+<footer><p><a href="https://nishida-s-08.github.io/felt-new-year/${ja ? 'ja/' : ''}">${ja ? '羊と並べて、未年の年賀状にする' : 'Put them on a Year of the Sheep card'}</a></p><p><a href="pictures/">${ja ? '背景が透明の無料画像 50点' : '50 free cut-out pictures'}</a></p><p>${ja ? '犬はこちら：' : 'Have a dog?'} <a href="https://nishida-s-08.github.io/felt-dog/${ja ? 'ja/' : ''}">${ja ? 'うちの犬を、羊毛フェルトに' : 'Your dog, in felt'}</a></p><p>${t.foot} <a href="https://nishida-s-08.github.io/needle-felt/${ja ? 'ja/' : ''}">needle-felt</a></p><p><a href="https://nishida-s-08.github.io/${ja ? 'ja/' : ''}">${t.foot2}</a></p></footer>
 </main>
 <div id="keep"><p id="say" role="status"></p><button id="pic" type="button">${t.pic}</button><button id="vid" type="button">${t.vid}</button><button id="link" type="button">${t.link}</button></div>
 <script type="application/json" id="tx">${JSON.stringify({ ...t.js, root: './' }).replaceAll('<', '\\u003c')}</script>
